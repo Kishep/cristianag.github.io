@@ -24,7 +24,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;paddin
 #pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--aria);color:var(--k)}
 :root{--fh:min(calc(100svh - 78px),76vw);--fw:calc(var(--fh)*.8);--col:calc((100vw - var(--fw))/2 - 4vw + var(--fw)*.13)}
 #intro{position:absolute;inset:0;padding:clamp(28px,13vh,130px) 4vw 0;display:grid;grid-template-columns:var(--col) 1fr var(--col);align-content:start;gap:22px 0}
-#intro h1{display:contents;font-size:clamp(30px,min(4.5vw,8.4vh),76px)}#intro h1 span{line-height:1.02;letter-spacing:-.04em;font-weight:500;font-size:clamp(34px,min(4.9vw,9vh),84px)}
+#intro h1{display:contents;font-size:clamp(30px,min(4.5vw,8.4vh),76px)}#intro h1 span{line-height:1.02;letter-spacing:-.04em;font-weight:500;font-size:max(34px,min(5.7vw,10.6vh,112px,var(--col)/5.25))}
 #intro h1 span+span{grid-column:3;text-align:right}#intro p{margin:0;max-width:27ch;grid-column:1}
 #io{position:absolute;bottom:62px;left:50%;margin-left:calc(var(--fw)/-2);width:var(--fw);height:var(--fh);will-change:transform;transform-origin:0 0}
 .fig{position:absolute;inset:0;aspect-ratio:4/5}.fig img{position:absolute;height:auto;display:block}
@@ -50,7 +50,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;paddin
 .porta:focus-visible{outline-offset:.12em}
 @media(hover:hover){#chi .porta:hover{color:#fff}.porta:hover::before{transform:scaleY(1)}.porta:hover img{transform:rotate(-7deg)}}
 #chi .porta:focus-visible,#chi .porta.va{color:#fff}.porta:focus-visible::before,.porta.va::before{transform:scaleY(1)}.porta:focus-visible img,.porta.va img{transform:rotate(-7deg)}
-.port{--fh:min(76svh - 50px,124vw);--fw:calc(var(--fh)*.8)}.port #intro{padding:clamp(18px,4vh,56px) 20px 0;grid-template-columns:minmax(0,1fr);gap:10px}.port #intro h1{display:block;margin:0}.port #intro h1 span+span{text-align:left}.port #intro p{max-width:46ch}
+.port{--fh:min(76svh - 50px,124vw);--fw:calc(var(--fh)*.8)}.port #intro{padding:clamp(18px,4vh,56px) 20px 0;grid-template-columns:minmax(0,1fr);gap:10px}.port #intro h1{display:block;margin:0}.port #intro h1 span{font-size:clamp(42px,7.4vw,80px)}.port #intro h1 span+span{text-align:left}.port #intro p{max-width:46ch}
 </style>
 <section id="home" aria-label="Home and about"><div id="pin">
 <div id="intro"><h1><span>Cristiana</span> <span>Gucciardino</span></h1><p>Game designer and frontend developer</p></div>
@@ -144,10 +144,10 @@ mark{color:#fff;background:url(img/parola-ottanio.webp) center/100% 100% no-repe
 #track button[aria-current]{color:#fff}
 #pill{position:absolute;inset:0 auto 0 0;width:25%;background:var(--oct);border-radius:99px;will-change:transform}
 #velo{position:fixed;inset:0;z-index:9;overflow:hidden;visibility:hidden}
-#velo img{position:absolute;left:-45vw;width:200vw;height:32vh;max-width:none;will-change:transform}
+#velo img{position:absolute;left:-80vw;width:260vw;height:40vh;max-width:none;will-change:transform}
 </style>
 <nav id="nav" aria-label="Sections"><div id="track"><b id="pill"></b></div></nav>
-<div id="velo" aria-hidden="true"><img alt="" style="top:-4vh"><img alt="" style="top:20vh"><img alt="" style="top:44vh"><img alt="" style="top:68vh"></div>
+<div id="velo" aria-hidden="true"><img alt="" style="top:-16vh"><img alt="" style="top:7vh"><img alt="" style="top:30vh"><img alt="" style="top:53vh"><img alt="" style="top:76vh"></div>
 
 <script>
 {
@@ -277,7 +277,7 @@ const bollo=p=>p.e?`<img class="soon" src="img/soon.webp" width="280" height="15
 const setMode=m=>{mode=m;$('lavori').className=m;$('strumenti').innerHTML=STRUMENTI[m].map(x=>`<li>${x}</li>`).join('');all('#modi button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
  $('lista').innerHTML=P[m].map((p,i)=>`<button data-i="${i}">${p.n}${bollo(p)}</button>`).join('');pick(0)};
 $('lista').onclick=e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)};
-/* quattro pennellate coprono lo schermo, sotto cambia la sezione, poi scorrono via */
+/* cinque pennellate, piu' larghe e alte dello schermo, coprono lo schermo, sotto cambia la sezione, poi scorrono via */
 let velo=false;
 const apri=async(m,b)=>{if(velo)return;if(calm){setMode(m);go(2);return}
  velo=true;b?.classList.add('va');const v=$('velo'),st=[...v.children],O=['game','web','mobile'],d=m==='game'||(cur===2&&O.indexOf(m)<O.indexOf(mode))?1:-1;
@@ -309,13 +309,13 @@ function measure(){
  L=$('home').offsetHeight-H;const end=document.documentElement.scrollHeight-H;
  tops=[0,L*.96,$('lavori').offsetTop,Math.min($('ciao').offsetTop,end)];
  const w=io.offsetWidth,h=io.offsetHeight,[a,b,c,d]=G;
- S0={x:io.offsetLeft+w*a,y:io.offsetTop+h*b,w:w*(c-a),h:h*(d-b),l:io.offsetLeft,t:io.offsetTop};S0.s=Math.min(Math.max(S0.w/W,S0.h/H),S0.h/($('scelta').offsetHeight*1.12));S0.c=$('scelta').offsetTop+$('scelta').offsetHeight/2-H/2;
+ S0={x:io.offsetLeft+w*a,y:io.offsetTop+h*b,w:w*(c-a),h:h*(d-b),l:io.offsetLeft,t:io.offsetTop};{const q=$('scelta'),g=document.createRange();g.selectNodeContents(q);chi.style.transform='none';const l=[...g.getClientRects()],a=Math.min(...l.map(x=>x.left)),z=Math.max(...l.map(x=>x.right));S0.s=Math.min(Math.max(S0.w/W,S0.h/H),S0.h/(q.offsetHeight*1.12),S0.w/((z-a)*1.13));S0.d=(a+z)/2-W/2}S0.c=$('scelta').offsetTop+$('scelta').offsetHeight/2-H/2;
  figs.forEach(o=>o.u=o.f.offsetWidth/1120);
  lit=-1;draw()}
 /* scorrendo, la scena e la presentazione crescono insieme: sembra di entrare nel portatile */
 function draw(){busy=0;figs.forEach(o=>o.r=0);const y=scrollY,t=clamp(y/(L*.55)),e=calm?(t>.4?1:0):t*t*(3-2*t);
- if(y<=L+H){const s=S0.s**(1-e),p=(s-S0.s)/(1-S0.s),k=s/S0.s,x0=S0.x+S0.w/2,y0=S0.y+S0.h/2,cx=x0+(W/2-x0)*p,cy=y0+(H/2-y0)*p,u=1-p**3,off=S0.c*s*u,ix=Math.max(0,(W-S0.w/S0.s)/2)*u,iy=Math.max(0,(H-S0.h/S0.s)/2)*u,sh=S0.c*u;
-  chi.style.transform=`translate3d(${cx-W/2*s}px,${cy-H/2*s-off}px,0) scale(${s})`;chi.style.clipPath=e<1?`inset(${Math.max(0,iy+sh)}px ${ix}px ${Math.max(0,iy-sh)}px ${ix}px round ${14*(1-p)}px)`:'none';
+ if(y<=L+H){const s=S0.s**(1-e),p=(s-S0.s)/(1-S0.s),k=s/S0.s,x0=S0.x+S0.w/2,y0=S0.y+S0.h/2,cx=x0+(W/2-x0)*p,cy=y0+(H/2-y0)*p,u=1-p**3,off=S0.c*s*u,ix=Math.max(0,(W-S0.w/S0.s)/2)*u,iy=Math.max(0,(H-S0.h/S0.s)/2)*u,sh=S0.c*u,dx=S0.d*u;
+  chi.style.transform=`translate3d(${cx-W/2*s-dx*s}px,${cy-H/2*s-off}px,0) scale(${s})`;chi.style.clipPath=e<1?`inset(${Math.max(0,iy+sh)}px ${Math.max(0,ix-dx)}px ${Math.max(0,iy-sh)}px ${Math.max(0,ix+dx)}px round ${14*(1-p)}px)`:'none';
   io.style.transform=`translate3d(${cx-S0.l-(x0-S0.l)*k}px,${cy-S0.t-(y0-S0.t)*k}px,0) scale(${k})`;io.style.visibility=e<1?'':'hidden';intro.style.opacity=clamp(1-e*3);
   const n=calm?9:Math.round(clamp((y/L-.5)/.36)*3)+(e<.02?9:0);if(n!==lit){lit=n;lines.forEach((l,i)=>l.classList.toggle('on',i<n))}
   const a=e<.95,c=e>.5;if(chi.inert!==a)chi.inert=a;if(intro.inert!==c)intro.inert=c}
