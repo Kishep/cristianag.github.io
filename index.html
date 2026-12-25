@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Cristiana Gucciardino portfolio</title>
+<meta name="description" content="Portfolio of Cristiana Gucciardino, game designer and frontend developer.">
+<link rel="icon" type="image/png" href="img/icona.png"><link rel="apple-touch-icon" href="img/icona.png">
+<meta name="claude:search" content="Portfolio of Cristiana Gucciardino, game designer and frontend developer: games, a VR serious game, web and mobile work. A painted portrait follows the cursor with her eyes and, slightly, her head. Scrolling zooms into the laptop she holds, where the words games, web and phone open each section behind a brush stroke. Minimal page in white, black and petrol blue, one sans typeface with a few italic words.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" href="font/instrument-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="font/newsreader-corsivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Sans;src:url(font/instrument-sans.woff2) format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:Corsivo;src:url(font/newsreader-corsivo.woff2) format('woff2');font-style:italic;font-display:swap}
+:root{color-scheme:light;--oct:#005f6e;--deep:#00444f;--mist:#c5dcdf;--k:#000;--w:#fff;--aria:#dfe9ea}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--oct);color:var(--k);font:17px/1.55 Sans,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;letter-spacing:-.03em;font-weight:500;margin:0;text-wrap:balance}
+em{font:italic 400 1.13em/0 Corsivo,Georgia,serif;letter-spacing:-.02em}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#home{height:280vh;height:280svh}
+#pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--aria);color:var(--k)}
+:root{--fh:min(calc(100svh - 78px),76vw);--fw:calc(var(--fh)*.8);--col:calc((100vw - var(--fw))/2 - 4vw + var(--fw)*.13)}
+#intro{position:absolute;inset:0;padding:clamp(28px,13vh,130px) 4vw 0;display:grid;grid-template-columns:var(--col) 1fr var(--col);align-content:start;gap:22px 0}
+#intro h1{display:contents;font-size:clamp(30px,min(4.5vw,8.4vh),76px)}#intro h1 span{line-height:1.02;letter-spacing:-.04em;font-weight:500;font-size:clamp(34px,min(4.9vw,9vh),84px)}
+#intro h1 span+span{grid-column:3;text-align:right}#intro p{margin:0;max-width:27ch;grid-column:1}
+#io{position:absolute;bottom:62px;left:50%;margin-left:calc(var(--fw)/-2);width:var(--fw);height:var(--fh);will-change:transform;transform-origin:0 0}
+.fig{position:absolute;inset:0;aspect-ratio:4/5}.fig img{position:absolute;height:auto;display:block}
+.bk,.head,.ft,.fr,.eye{position:absolute;inset:0}.bk,.head,.ft,.fr,.pu{will-change:transform}.bk,.head{transform-origin:50% 37%}.or{transform-origin:50% 9%;will-change:transform}.t1{transform-origin:32% 3%;will-change:transform}.t2{transform-origin:92% 3%;will-change:transform}
+#tie{position:absolute;left:41%;top:45.5%;width:19%;height:15.3%;cursor:pointer}
+/* capelli strofinati: arruffata e faccia stupita, poi torna normale */
+#io,.peek{touch-action:pan-y pinch-zoom}
+.s{opacity:0;visibility:hidden;transition:opacity .22s,visibility 0s .22s}.arr .s{opacity:1;visibility:visible;transition:none}.arr .n{opacity:0}.pu{transition:scale .2s}.arr .pu{scale:.86;transition:none}
+.arr .e0{clip-path:polygon(46.79% 20.14%,46.76% 19.61%,46.55% 19.12%,46.19% 18.66%,45.71% 18.24%,45.18% 17.86%,44.54% 17.51%,43.78% 17.2%,42.95% 16.92%,42.08% 16.71%,41.25% 16.57%,40.41% 16.49%,39.54% 16.47%,38.68% 16.51%,37.86% 16.64%,37.14% 16.86%,36.48% 17.19%,35.84% 17.63%,35.28% 18.14%,34.87% 18.7%,34.64% 19.29%,34.63% 19.94%,34.8% 20.67%,35.12% 21.42%,35.55% 22.13%,36.07% 22.71%,36.72% 23.2%,37.52% 23.63%,38.41% 23.98%,39.31% 24.23%,40.18% 24.36%,41.03% 24.35%,41.9% 24.22%,42.76% 23.99%,43.57% 23.68%,44.29% 23.29%,44.95% 22.78%,45.6% 22.14%,46.16% 21.44%,46.57% 20.75%)!important}.arr .e1{clip-path:polygon(53.21% 20.14%,53.24% 19.61%,53.45% 19.12%,53.81% 18.66%,54.29% 18.24%,54.82% 17.86%,55.46% 17.51%,56.22% 17.2%,57.05% 16.92%,57.92% 16.71%,58.75% 16.57%,59.59% 16.49%,60.46% 16.47%,61.32% 16.51%,62.14% 16.64%,62.86% 16.86%,63.52% 17.19%,64.16% 17.63%,64.72% 18.14%,65.13% 18.7%,65.36% 19.29%,65.37% 19.94%,65.2% 20.67%,64.88% 21.42%,64.45% 22.13%,63.93% 22.71%,63.28% 23.2%,62.48% 23.63%,61.59% 23.98%,60.69% 24.23%,59.82% 24.36%,58.97% 24.35%,58.1% 24.22%,57.24% 23.99%,56.43% 23.68%,55.71% 23.29%,55.05% 22.78%,54.4% 22.14%,53.84% 21.44%,53.43% 20.75%)!important}
+@media(prefers-reduced-motion:no-preference){.arr .ch{transform-origin:50% 42%;animation:gonfia .6s}.dopo .head{animation:scuoti .45s}}
+@keyframes gonfia{0%{scale:.9 .95}22%{scale:1.05 1.02}45%{scale:.98}68%{scale:1.015}100%{scale:1}}
+@keyframes scuoti{0%{rotate:0deg}25%{rotate:1.5deg}55%{rotate:-1.2deg}80%{rotate:.5deg}100%{rotate:0deg}}
+#intro{pointer-events:none}#intro span,#intro p{pointer-events:auto}
+#chi{position:absolute;inset:0;will-change:transform,clip-path;transform-origin:0 0;background:#f3f7f7;padding:clamp(18px,5vh,60px) max(6vw,20px) 104px;display:flex;flex-direction:column;justify-content:center;gap:clamp(18px,4.5vh,48px)}
+#chi .dico{margin:0;font-weight:450;letter-spacing:-.035em;font-size:clamp(33px,min(6vw,9.6vh),96px);line-height:1.14;max-width:16.5em;text-wrap:pretty}
+#chi small{font-size:.58em;letter-spacing:-.02em;white-space:nowrap}
+#chi .f{color:#93aaae;transition:color .25s}#chi .f.on{color:#000}
+.porta{position:relative;display:inline-block;color:inherit;letter-spacing:inherit;line-height:1;padding:0 .1em;margin:-.2em -.04em;isolation:isolate;transition:color .2s}
+.porta::before{content:"";position:absolute;z-index:-1;inset:-.02em -.4em -.2em -.36em;background:url(img/tratto-nero.webp) center/100% 100% no-repeat;transform:scaleY(.13);transform-origin:50% 100%;transition:transform .32s cubic-bezier(.3,1.35,.5,1)}
+.porta[data-m=web]::before{background-image:url(img/tratto-ottanio.webp)}.porta[data-m=mobile]::before{background-image:url(img/tratto-bordeaux.webp)}
+.porta img{position:absolute;left:50%;bottom:88%;width:clamp(84px,2.1em,190px);height:auto;margin-left:calc(clamp(84px,2.1em,190px)/-2);transform:translateY(40%) scale(0) rotate(-24deg);transition:transform .35s cubic-bezier(.3,1.5,.5,1);pointer-events:none}
+.porta[data-m=mobile] img{width:clamp(38px,.8em,76px);margin-left:calc(clamp(38px,.8em,76px)/-2)}
+.porta:focus-visible{outline-offset:.12em}
+@media(hover:hover){#chi .porta:hover{color:#fff}.porta:hover::before{transform:scaleY(1)}.porta:hover img{transform:rotate(-7deg)}}
+#chi .porta:focus-visible,#chi .porta.va{color:#fff}.porta:focus-visible::before,.porta.va::before{transform:scaleY(1)}.porta:focus-visible img,.porta.va img{transform:rotate(-7deg)}
+.port{--fh:min(76svh - 50px,124vw);--fw:calc(var(--fh)*.8)}.port #intro{padding:clamp(18px,4vh,56px) 20px 0;grid-template-columns:minmax(0,1fr);gap:10px}.port #intro h1{display:block;margin:0}.port #intro h1 span+span{text-align:left}.port #intro p{max-width:46ch}
+</style>
+<section id="home" aria-label="Home and about"><div id="pin">
+<div id="intro"><h1><span>Cristiana</span> <span>Gucciardino</span></h1><p>Game designer and frontend developer</p></div>
+<div id="io"><div class="fig"><div class="bk"><img src="img/c_back.webp" width="854" height="957" alt="" style="left:19.071%;top:1.429%;width:61.0%"><img class="s ch" src="img/c_back2.webp" width="1129" height="1005" alt="" style="left:9.214%;top:0.0%;width:80.643%"></div><img src="img/c_body.webp" width="1341" height="1234" alt="Painted portrait of Cristiana: black wavy hair with long curtain bangs, gold drop earrings with a petrol blue stone, oversized burgundy sweater over a petrol blue shirt and tie, holding an open laptop" style="left:2.143%;top:29.486%;width:95.786%"><img class="t2" src="img/c_tie2.webp" width="100" height="270" alt="" style="left:43.071%;top:49.886%;width:7.143%"><img class="t1" src="img/c_tie1.webp" width="112" height="271" alt="" style="left:48.0%;top:49.829%;width:8.0%"><img src="img/c_sopra.webp" width="1014" height="1003" alt="" style="left:13.786%;top:40.514%;width:72.429%"><div class="head"><img src="img/c_face.webp" width="533" height="502" alt="" style="left:31.0%;top:6.457%;width:38.071%"><div class="ft"><img class="n" src="img/c_feat.webp" width="458" height="404" alt="" style="left:33.643%;top:10.114%;width:32.714%"><img class="s" src="img/c_feat2.webp" width="473" height="447" alt="" style="left:33.071%;top:8.743%;width:33.786%"><div class="eye e0" style="clip-path:polygon(46.61% 20.29%,46.6% 19.98%,46.46% 19.71%,46.19% 19.46%,45.85% 19.24%,45.44% 19.04%,45.0% 18.86%,44.5% 18.69%,43.92% 18.53%,43.27% 18.4%,42.59% 18.29%,41.91% 18.2%,41.25% 18.14%,40.59% 18.11%,39.9% 18.1%,39.21% 18.11%,38.53% 18.16%,37.9% 18.24%,37.32% 18.36%,36.77% 18.52%,36.23% 18.73%,35.73% 18.97%,35.3% 19.24%,34.98% 19.54%,34.82% 19.86%,34.83% 20.22%,34.97% 20.64%,35.23% 21.08%,35.58% 21.53%,35.99% 21.94%,36.43% 22.29%,36.93% 22.59%,37.51% 22.88%,38.16% 23.13%,38.84% 23.34%,39.52% 23.49%,40.18% 23.57%,40.84% 23.57%,41.53% 23.5%,42.22% 23.38%,42.9% 23.2%,43.53% 22.97%,44.11% 22.71%,44.65% 22.39%,45.2% 21.98%,45.7% 21.54%,46.13% 21.08%,46.44% 20.65%)"><img class="pu" src="img/c_iride.webp" width="86" height="86" alt="" style="left:37.429%;top:18.086%;width:6.571%"></div><div class="eye e1" style="clip-path:polygon(53.39% 20.29%,53.4% 19.98%,53.54% 19.71%,53.81% 19.46%,54.15% 19.24%,54.56% 19.04%,55.0% 18.86%,55.5% 18.69%,56.08% 18.53%,56.73% 18.4%,57.41% 18.29%,58.09% 18.2%,58.75% 18.14%,59.41% 18.11%,60.1% 18.1%,60.79% 18.11%,61.47% 18.16%,62.1% 18.24%,62.68% 18.36%,63.23% 18.52%,63.77% 18.73%,64.27% 18.97%,64.7% 19.24%,65.02% 19.54%,65.18% 19.86%,65.17% 20.22%,65.03% 20.64%,64.77% 21.08%,64.42% 21.53%,64.01% 21.94%,63.57% 22.29%,63.07% 22.59%,62.49% 22.88%,61.84% 23.13%,61.16% 23.34%,60.48% 23.49%,59.82% 23.57%,59.16% 23.57%,58.47% 23.5%,57.78% 23.38%,57.1% 23.2%,56.47% 22.97%,55.89% 22.71%,55.35% 22.39%,54.8% 21.98%,54.3% 21.54%,53.87% 21.08%,53.56% 20.65%)"><img class="pu" src="img/c_iride.webp" width="86" height="86" alt="" style="left:56.000%;top:18.086%;width:6.571%"></div><img class="n" src="img/c_lids.webp" width="523" height="155" alt="" style="left:31.357%;top:16.114%;width:37.357%"><img class="s" src="img/c_lids2.webp" width="523" height="196" alt="" style="left:31.357%;top:14.571%;width:37.357%"></div><div class="fr"><img src="img/c_front.webp" width="845" height="945" alt="" style="left:19.857%;top:1.314%;width:60.357%"><img class="s" src="img/c_front2.webp" width="1049" height="990" alt="" style="left:12.0%;top:0.0%;width:74.929%"></div><img class="or" src="img/c_orl.webp" width="46" height="122" alt="" style="left:31.071%;top:24.286%;width:3.286%"><img class="or" src="img/c_orr.webp" width="46" height="122" alt="" style="left:65.714%;top:24.286%;width:3.286%"></div></div><div id="tie"></div></div>
+<div id="chi"><h2 hidden>About</h2>
+<p class="dico" id="scelta"><span class="f">Hi, I'm Cristiana.</span> <span class="f">I design <button class="porta" data-m="game"><em>games</em><img src="img/pad.webp" width="330" height="198" alt=""></button> <small>(even in XR!)</small></span> <span class="f">and build interfaces for the <button class="porta" data-m="web"><em>web</em><img src="img/web.webp" width="330" height="276" alt=""></button> and your <button class="porta" data-m="mobile"><em>phone</em><img src="img/telefono.webp" width="200" height="380" alt=""></button>.</span></p></div>
+</div></section>
+
+<style>
+#lavori{background:var(--k);color:var(--w);min-height:100vh;min-height:100svh;padding:clamp(28px,6vh,72px) max(5vw,20px) 140px;--q:#96a5a8}
+#lavori.web,#lavori.mobile{background:#fff;color:#000;--q:#5c6c6f}
+.in{max-width:1240px;margin:auto}
+#modi{display:flex;justify-content:space-between;gap:0 18px;margin-bottom:clamp(22px,5vh,56px)}
+#modi button{white-space:nowrap;font-size:clamp(min(9vw,36px),6vw,84px);line-height:1.2;color:var(--q);transition:color .2s}
+#modi button:hover,#modi button[aria-pressed=true]{color:inherit}
+/* strumenti: spenti, con la pennellata quelli del progetto aperto */
+#strumenti{list-style:none;margin:0 0 clamp(26px,5vh,52px);padding:0;display:flex;flex-wrap:wrap;gap:6px 20px;font-size:clamp(15px,1.25vw,17px);line-height:1.5;color:var(--q)}
+#strumenti li{position:relative;isolation:isolate;transition:color .2s}#strumenti li::before{content:"";position:absolute;z-index:-1;inset:-.08em -.42em -.1em;background:url(img/parola-ottanio.webp) center/100% 100% no-repeat;transform:scaleX(0);transform-origin:0 50%;transition:transform .35s cubic-bezier(.3,.9,.4,1)}
+#strumenti .usa{color:#fff}#strumenti .usa::before{transform:none}.web #strumenti li::before,.mobile #strumenti li::before{background-image:url(img/parola-bordeaux.webp)}
+.web #strumenti{justify-content:center}.mobile #strumenti{justify-content:flex-end}
+.sel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:clamp(24px,5vw,72px);align-items:start}
+#lista{display:grid;justify-items:start}
+#lista button{font-weight:700;text-align:left;padding:7px 0;min-height:40px;font-size:clamp(18px,1.7vw,22px);line-height:1.25;color:var(--q);transition:color .15s}
+#lista button:hover,#lista button[aria-pressed=true]{color:inherit}
+/* video dei progetti */
+.cor{width:100%;aspect-ratio:16/9;max-height:max(52vh,200px);border-radius:6px;overflow:hidden}
+.vid{position:relative;width:100%;height:100%;cursor:pointer}.vid video{display:block;width:100%;height:100%;object-fit:cover}
+.pausa{position:absolute;right:10px;bottom:10px;width:40px;height:40px;border-radius:50%;background:#000a;opacity:0;transition:opacity .2s}
+.pausa::before{content:"";position:absolute;inset:13px 14px;border:solid #fff;border-width:0 4px}.pausa.ferma{opacity:1}.pausa.ferma::before{inset:12px 11px 12px 15px;border:0;background:#fff;clip-path:polygon(0 0,100% 50%,0 100%)}
+.vid:hover .pausa,.pausa:focus-visible{opacity:1}@media(hover:none){.pausa{opacity:.75}}
+.carta{display:grid;place-items:center;background:var(--oct);color:#fff;text-align:center}.carta em{font-size:clamp(38px,6vw,84px);line-height:1.1;padding:0 .3em}
+.cor.sito{display:flex;flex-direction:column;border:2px solid #000;border-radius:12px;background:#000;aspect-ratio:auto;max-height:none}.sito i{flex:none;height:30px;background:radial-gradient(circle at 17px 50%,#d9604f 5px,#0000 5.6px),radial-gradient(circle at 35px 50%,#e0a144 5px,#0000 5.6px),radial-gradient(circle at 53px 50%,#2f9f9a 5px,#0000 5.6px)}.sito .vid{height:auto;aspect-ratio:16/10;max-height:max(52vh,200px)}.sito video{object-position:50% 0}
+.cor.app{aspect-ratio:auto;max-height:none;background:none;display:grid;justify-items:center}.app .carta em{font-size:38px}.app .carta{cursor:auto}.app .vid{height:clamp(480px,70vh,660px);width:auto;aspect-ratio:408/862;background:#000;border-radius:40px;padding:8px;overflow:visible}.app video{border-radius:32px}.cor.app{overflow:visible}.app .pausa{right:20px;bottom:28px}
+/* tasti laterali del telefono */
+.app .vid::before,.app .vid::after{content:"";position:absolute;width:3px;background:#000}.app .vid::before{left:-2.5px;top:19%;height:7%;border-radius:3px 0 0 3px;box-shadow:0 calc(clamp(480px,70vh,660px)*.095) #000}.app .vid::after{right:-2.5px;top:23%;height:10%;border-radius:0 3px 3px 0}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(28px,4vw,56px);margin-top:26px}
+.info p,.info dl,.info dd,.info ul{margin:0;padding:0}.info .t{font-size:clamp(18px,1.6vw,21px);line-height:1.45;text-wrap:pretty}
+.info ul{list-style:none;display:grid;gap:8px;align-content:start}.go{display:inline-block;padding:10px 0;margin-top:8px;text-underline-offset:.22em;text-decoration-thickness:1px}.go:hover{text-decoration-thickness:2px}
+.info dl{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 32px;font-size:15px}.info dl div{display:flex;gap:8px}.info dt{flex:none;color:var(--q)}
+/* frase d'apertura e racconto del progetto */
+.apre{margin:28px 0 0;font-size:clamp(24px,2.7vw,38px);line-height:1.2;letter-spacing:-.02em;text-wrap:balance}
+.caso{margin-top:34px;border-top:1px solid color-mix(in srgb,currentColor 35%,#0000)}
+.caso summary{display:flex;align-items:center;gap:16px;padding:16px 0;font-size:clamp(20px,1.9vw,26px);cursor:pointer;list-style:none}.caso summary::-webkit-details-marker{display:none}
+/* quaderno dipinto: chiuso, e aperto quando si apre il racconto */
+.qua{position:relative;flex:none;width:74px;aspect-ratio:240/173;margin-left:-6px;rotate:-5deg;transition:rotate .35s cubic-bezier(.3,1.5,.5,1),scale .35s cubic-bezier(.3,1.5,.5,1)}.qua img{position:absolute;inset:0;width:100%;height:auto}.qua img+img,.caso[open] .qua img:first-child{opacity:0}.caso[open] .qua img+img{opacity:1}.caso[open] .qua{rotate:3deg;scale:1.12}.caso summary:hover .qua{rotate:5deg;scale:1.1}
+@media(prefers-reduced-motion:reduce){.qua{transition:none}}
+.caso summary::after{content:"";margin-left:auto;flex:none;width:20px;height:20px;background:linear-gradient(currentColor 0 0) 50%/100% 2px no-repeat,linear-gradient(currentColor 0 0) 50%/2px 100% no-repeat;transition:rotate .3s}.caso[open] summary::after{rotate:45deg}
+.caso>div{padding-bottom:30px;font-size:clamp(17px,1.45vw,19px);line-height:1.55}.caso h3{margin:38px 0 8px;font-size:clamp(20px,1.9vw,26px);font-weight:500;letter-spacing:-.01em;line-height:1.25}.caso h3:first-child{margin-top:8px}.caso p{margin:0 0 12px;max-width:62ch;text-wrap:pretty}
+/* parole chiave: <mark>parola</mark>, colore diverso per sezione */
+mark{color:#fff;background:url(img/parola-ottanio.webp) center/100% 100% no-repeat;padding:.06em .24em .1em;margin:0 -.05em;-webkit-box-decoration-break:clone;box-decoration-break:clone}.web mark,.mobile mark{background-image:url(img/parola-bordeaux.webp)}
+.caso b{font-weight:600}.ma{color:#f59bc2}.ho{color:#f2a65a}.ly{color:#83cdea}.el{color:#c3cfd1}.gi{color:#f4d64e}.ro{color:#ff7d70}.foto{display:block;width:100%;height:100%;object-fit:cover}
+.caso ol{list-style:none;margin:20px 0 0;padding:0;max-width:66ch}.caso li{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:4px 18px;padding:14px 0;border-top:1px solid color-mix(in srgb,currentColor 22%,#0000)}
+.caso figure{margin:26px 0 8px;max-width:720px}.caso figure img{display:block;width:100%;height:auto;border-radius:6px}.caso figcaption{margin-top:10px;font-size:15px;line-height:1.45;color:var(--q)}
+@media(max-width:480px){.caso li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.sel,.info{grid-template-columns:minmax(0,1fr)}#lista{display:flex;flex-wrap:wrap;gap:0 18px}}
+/* cartellino dipinto accanto al nome */
+#lista img{display:inline-block;vertical-align:middle;width:60px;height:auto;margin:-10px 0 -10px 10px;rotate:5deg;transition:rotate .35s cubic-bezier(.3,1.5,.5,1),scale .35s cubic-bezier(.3,1.5,.5,1);pointer-events:none}#lista button:hover img{rotate:-4deg;scale:1.08}
+@media(max-width:700px){#lista img{width:54px;margin-left:7px}}
+/* ogni sezione sta dove sta il suo titolo: Games a sinistra, Web al centro, Mobile a destra (specchio di Games) */
+.web .sel{grid-template-columns:minmax(0,1fr);gap:22px}.web .sel>:first-child{display:contents}.web #lista{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;order:1}.web #quadro{order:2;width:100%;max-width:720px;margin:0 auto}.web .info dl{justify-content:center}
+.mobile #lista{justify-items:end;justify-content:end}.mobile #lista button{text-align:right}
+@media(min-width:701px){.mobile .sel{grid-template-columns:minmax(0,2.4fr) minmax(0,1fr)}.mobile .sel>*{grid-row:1}.mobile .sel>:first-child{grid-column:2}.mobile #quadro{grid-column:1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}.mobile .info{grid-template-columns:minmax(0,1fr);margin:0}.mobile #quadro:has(.apre){gap:22px clamp(28px,5vw,72px)}.mobile #quadro:has(.apre) .cor{grid-row:1/3}.mobile .apre{margin:0;align-self:end}.mobile .apre+.info{align-self:start}.mobile .caso{grid-column:1/-1}}</style>
+<section id="lavori" aria-label="Work"><div class="in"><div id="modi"><button data-m="game"><em>Games</em></button><button data-m="web"><em>Web</em></button><button data-m="mobile"><em>Mobile</em></button></div>
+<ul id="strumenti" aria-label="Tools I use"></ul>
+<div class="sel"><div><div id="lista"></div></div><div id="quadro" aria-live="polite"></div></div></div></section>
+
+<style>
+#altro{background:var(--aria);padding:clamp(72px,16vh,180px) max(5vw,20px) clamp(110px,18vh,190px)}
+#altro p{margin:0 0 .9em;font-size:clamp(22px,2.9vw,42px);line-height:1.28;letter-spacing:-.025em;max-width:27em;text-wrap:pretty}#altro p:last-child{margin:0}
+</style>
+<section id="altro" aria-label="More about me"><div class="in"><p>I studied <em>Cinema and Digital Media Engineering</em> at Politecnico di Torino. I did my bachelor's there too, and finished my master's in 2026 with a thesis in collaboration with <em>LINKS Foundation</em>.</p>
+<p>I speak Italian, English (B2) and a little bit of Spanish and French.</p></div></section>
+
+<style>
+#ciao{position:relative;background:var(--oct);color:var(--w);min-height:100vh;min-height:100svh;overflow:hidden;padding:clamp(56px,14vh,150px) max(5vw,20px) 120px}
+#ciao .dico{margin:0;font-weight:450;letter-spacing:-.035em;font-size:clamp(30px,4.7vw,76px);line-height:1.18;max-width:17em;text-wrap:pretty}
+#ciao .io{text-decoration:none}.un{white-space:nowrap}@media(max-width:400px){#ciao .dico{font-size:7.7vw}}#ciao .ic img{display:inline-block;width:1.18em;height:auto;vertical-align:.08em;margin:-.2em .2em -.2em .04em;rotate:-6deg;transition:rotate .35s cubic-bezier(.3,1.5,.5,1),scale .35s cubic-bezier(.3,1.5,.5,1)}#ciao .ic:hover img,#ciao .ic:focus-visible img{rotate:7deg;scale:1.14}
+@media(min-width:701px){#ciao .dico{font-size:min(3.9vw,76px);max-width:none}#ciao .riga{display:block;white-space:nowrap}#ciao a{white-space:nowrap}#ciao wbr{display:none}}
+#ciao a{text-decoration-thickness:.045em;text-underline-offset:.13em;transition:color .2s}#ciao a:hover{color:#f1c9b4}
+.peek{position:absolute;right:1vw;bottom:0;width:min(38vw,560px);aspect-ratio:1/.62;overflow:hidden}.peek{content-visibility:auto}.peek .fig{inset:0 0 auto}
+@media(max-width:1100px){.peek{right:50%;transform:translateX(50%);width:min(84vw,46vh)}}
+</style>
+<section id="ciao" aria-label="Contact"><h2 hidden>Contact</h2><p class="dico">Want to make something together? <span class="riga"><a class="io" href="mailto:cristianagucciardino@gmail.com"><em>Email me</em></a> at <a class="ic" href="mailto:cristianagucciardino@gmail.com"><span class="un"><img src="img/lettera.webp" width="220" height="151" alt="">cristianagucciardino</span><wbr>@gmail.com</a>,</span> or connect with me on <a class="ic" href="https://www.linkedin.com/in/cristiana-gucciardino-1b7382338" target="_blank" rel="noopener"><span class="un"><img src="img/biglietto.webp" width="220" height="140" alt=""><em>LinkedIn</em></span></a>.</p>
+<div class="peek" aria-hidden="true"><div class="fig"><div class="bk"><img src="img/c_back.webp" width="854" height="957" alt="" style="left:19.071%;top:1.429%;width:61.0%"><img class="s ch" src="img/c_back2.webp" width="1129" height="1005" alt="" style="left:9.214%;top:0.0%;width:80.643%"></div><img src="img/c_body.webp" width="1341" height="1234" alt="" style="left:2.143%;top:29.486%;width:95.786%"><img class="t2" src="img/c_tie2.webp" width="100" height="270" alt="" style="left:43.071%;top:49.886%;width:7.143%"><img class="t1" src="img/c_tie1.webp" width="112" height="271" alt="" style="left:48.0%;top:49.829%;width:8.0%"><img src="img/c_sopra.webp" width="1014" height="1003" alt="" style="left:13.786%;top:40.514%;width:72.429%"><div class="head"><img src="img/c_face.webp" width="533" height="502" alt="" style="left:31.0%;top:6.457%;width:38.071%"><div class="ft"><img class="n" src="img/c_feat.webp" width="458" height="404" alt="" style="left:33.643%;top:10.114%;width:32.714%"><img class="s" src="img/c_feat2.webp" width="473" height="447" alt="" style="left:33.071%;top:8.743%;width:33.786%"><div class="eye e0" style="clip-path:polygon(46.61% 20.29%,46.6% 19.98%,46.46% 19.71%,46.19% 19.46%,45.85% 19.24%,45.44% 19.04%,45.0% 18.86%,44.5% 18.69%,43.92% 18.53%,43.27% 18.4%,42.59% 18.29%,41.91% 18.2%,41.25% 18.14%,40.59% 18.11%,39.9% 18.1%,39.21% 18.11%,38.53% 18.16%,37.9% 18.24%,37.32% 18.36%,36.77% 18.52%,36.23% 18.73%,35.73% 18.97%,35.3% 19.24%,34.98% 19.54%,34.82% 19.86%,34.83% 20.22%,34.97% 20.64%,35.23% 21.08%,35.58% 21.53%,35.99% 21.94%,36.43% 22.29%,36.93% 22.59%,37.51% 22.88%,38.16% 23.13%,38.84% 23.34%,39.52% 23.49%,40.18% 23.57%,40.84% 23.57%,41.53% 23.5%,42.22% 23.38%,42.9% 23.2%,43.53% 22.97%,44.11% 22.71%,44.65% 22.39%,45.2% 21.98%,45.7% 21.54%,46.13% 21.08%,46.44% 20.65%)"><img class="pu" src="img/c_iride.webp" width="86" height="86" alt="" style="left:37.429%;top:18.086%;width:6.571%"></div><div class="eye e1" style="clip-path:polygon(53.39% 20.29%,53.4% 19.98%,53.54% 19.71%,53.81% 19.46%,54.15% 19.24%,54.56% 19.04%,55.0% 18.86%,55.5% 18.69%,56.08% 18.53%,56.73% 18.4%,57.41% 18.29%,58.09% 18.2%,58.75% 18.14%,59.41% 18.11%,60.1% 18.1%,60.79% 18.11%,61.47% 18.16%,62.1% 18.24%,62.68% 18.36%,63.23% 18.52%,63.77% 18.73%,64.27% 18.97%,64.7% 19.24%,65.02% 19.54%,65.18% 19.86%,65.17% 20.22%,65.03% 20.64%,64.77% 21.08%,64.42% 21.53%,64.01% 21.94%,63.57% 22.29%,63.07% 22.59%,62.49% 22.88%,61.84% 23.13%,61.16% 23.34%,60.48% 23.49%,59.82% 23.57%,59.16% 23.57%,58.47% 23.5%,57.78% 23.38%,57.1% 23.2%,56.47% 22.97%,55.89% 22.71%,55.35% 22.39%,54.8% 21.98%,54.3% 21.54%,53.87% 21.08%,53.56% 20.65%)"><img class="pu" src="img/c_iride.webp" width="86" height="86" alt="" style="left:56.000%;top:18.086%;width:6.571%"></div><img class="n" src="img/c_lids.webp" width="523" height="155" alt="" style="left:31.357%;top:16.114%;width:37.357%"><img class="s" src="img/c_lids2.webp" width="523" height="196" alt="" style="left:31.357%;top:14.571%;width:37.357%"></div><div class="fr"><img src="img/c_front.webp" width="845" height="945" alt="" style="left:19.857%;top:1.314%;width:60.357%"><img class="s" src="img/c_front2.webp" width="1049" height="990" alt="" style="left:12.0%;top:0.0%;width:74.929%"></div><img class="or" src="img/c_orl.webp" width="46" height="122" alt="" style="left:31.071%;top:24.286%;width:3.286%"><img class="or" src="img/c_orr.webp" width="46" height="122" alt="" style="left:65.714%;top:24.286%;width:3.286%"></div></div></div></section>
+
+<style>
+#nav{position:fixed;z-index:5;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(440px,calc(100% - 20px));background:#fff;color:#000;border-radius:99px;padding:4px;box-shadow:0 0 0 1px #0000001f;user-select:none;-webkit-user-select:none}
+#track{position:relative;display:grid;grid-template-columns:repeat(4,1fr);height:50px;touch-action:none;cursor:grab}
+#track:active{cursor:grabbing}
+#track button{position:relative;font-weight:500;font-size:16px;cursor:inherit;transition:color .15s}
+#track button[aria-current]{color:#fff}
+#pill{position:absolute;inset:0 auto 0 0;width:25%;background:var(--oct);border-radius:99px;will-change:transform}
+#velo{position:fixed;inset:0;z-index:9;overflow:hidden;visibility:hidden}
+#velo img{position:absolute;left:-45vw;width:200vw;height:32vh;max-width:none;will-change:transform}
+</style>
+<nav id="nav" aria-label="Sections"><div id="track"><b id="pill"></b></div></nav>
+<div id="velo" aria-hidden="true"><img alt="" style="top:-4vh"><img alt="" style="top:20vh"><img alt="" style="top:44vh"><img alt="" style="top:68vh"></div>
+
+<script>
+{
+const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const R=(n,f)=>[...Array(n)].map((_,i)=>f(i)).join(''),clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+/* ---- PROGETTI: cambia qui ----
+   n nome, k genere o tipo, st stato (Prototype, Demo, Finished game...), a frase d'apertura, t testo, caso racconto che si apre, f punti, d dettagli, s strumenti da evidenziare (scritti come in STRUMENTI), u link, e:"soon" mette il cartellino. Per evidenziare una parola chiave: <mark>parola</mark>.
+   v nome del file in video/ (serve .mp4 e .jpg con lo stesso nome); i immagine al posto del video: [file in img/, descrizione]; senza v e senza i compare un cartello con il nome.
+   c cornice del video: "sito" = finestra del browser, "app" = telefono */
+const P={game:[
+{n:"Whispering Walls",k:"Point-and-click adventure",st:"Demo",a:"You're a ghost, and the only way to find out what happened is to possess your family members.",t:"My first game, made in about eight months at Level Up Lab, a student game dev team. Our group, Sensha Kittens, had eight people, all on their first real game, and I was <mark>the only designer</mark>.",f:["The <mark>possession system</mark> that lets you switch characters", "Puzzles and <mark>branching dialogue</mark> that change with who you possess", "The story, the house and <mark>every line of dialogue</mark>"],d:{"Role": "Game, level and narrative design (solo)"},s:["Unity", "GitHub", "Notion", "Jira"],u:["Download it on itch.io","https://sensha-kittens.itch.io/whispering-walls"],
+ caso:`<h3>Why possession</h3>
+<p>We wanted an old-school point-and-click with a twist. We were a small team and couldn't build big spaces, so we <mark>set everything in one house</mark>. I came up with possession because it makes <mark>the same rooms feel different</mark> depending on who you are.</p>
+<h3>Who you can possess</h3>
+<p><b class="ma">Malva</b> is everybody's favourite, so she can get more out of people. Her extra choices show up in pink. <b class="ho">Holland</b> is an archaeologist who reads inscriptions nobody else can, and those are orange. <b class="ly">Lynette</b> can handle objects the others can't even touch, and her actions are light blue.</p>
+<h3>One puzzle that needs everybody</h3>
+<p>In George's study there's a painting of a smiling girl. To get anything out of her, you need all of them.</p>
+<ol>
+<li><b class="el">Elliot</b><span>As a ghost he floats through the locked door. The plaque says "Smiling girl", then some words he can't read, then 1717.</span></li>
+<li><b class="ho">Holland</b><span>He types 1717 and the door opens. He can read the missing words too: she loves mouse jokes. He tells her three, and she doesn't laugh.</span></li>
+<li><b class="ma">Malva</b><span>She knows a better one. The girl laughs and starts talking, and it turns out she wants something.</span></li>
+<li><b class="ly">Lynette</b><span>The first thing you need for that is a gem so cold that only Lynette can pick it up.</span></li>
+</ol>
+<h3>How a room gets made</h3>
+<p>I started with a <mark>rough sketch</mark>: what's in the room, what you can do with it and where each door goes. Once the room was painted, I <mark>drew on top of it</mark> to show the team what each thing does.</p>
+<figure><img src="img/serra-1.webp" width="1400" height="724" loading="lazy" alt="Rough pen sketch of a greenhouse with notes in Italian about objects and interactions"><figcaption>The greenhouse, first sketch.</figcaption></figure>
+<figure><img src="img/serra-2.webp" width="1400" height="594" loading="lazy" alt="Painted greenhouse with coloured outlines around the interactive parts"><figcaption>The painted room with my notes. Orange is an object, pink is an action, green is a description.</figcaption></figure>
+<figure><img src="img/serra-3.webp" width="1400" height="875" loading="lazy" alt="The finished greenhouse in the game, with Celia, Holland and Elliot"><figcaption>The same room in the game, with Celia in her chair and Holland next to her.</figcaption></figure>
+<figure><img src="img/ospiti.webp" width="1400" height="636" loading="lazy" alt="Painted guest room with a door, wardrobe and drawers outlined in light blue"><figcaption>The guest room, on the night you become a ghost. Light blue marks what only a ghost can do.</figcaption></figure>
+<h3>What I changed along the way</h3>
+<p>At first you picked one person at the start of the day and stayed with them until night. Everyone got you to the same result, just by a different road, so it hardly mattered who you picked. I changed the rules so that you switch <mark>during the day</mark>, and you have to <mark>combine three people's skills</mark> to get through it.</p>
+<p>Playtesters were also skipping the dialogue. I <mark>cut it down</mark> and <mark>used colours</mark> to show what only the character you're playing can do.</p>
+<h3>What we cut</h3>
+<p>The plan was four long days, several endings and a whole family to possess, across four floors, a garden and a chapel. We made the tutorial, the first day, <mark>three characters and two floors</mark>.</p>
+<figure><img src="img/villa.webp" width="1080" height="1080" loading="lazy" alt="Hand-drawn floor plan of the Remington house, with three rooms painted over"><figcaption>My plan of the whole house. The rooms under the paint are spoilers.</figcaption></figure>
+<h3>If I made it again</h3>
+<p>Most of all, I'd make the <mark>dialogue leaner</mark> still. The core of the game works, but players can get lost, so I'd look for ways to make the actions feel <mark>more instinctive</mark>.</p>
+<p>I'd also <mark>shorten the tutorial</mark> on the first day. Possession is what the game is really about, and you should get to it sooner.</p>`,
+ v:"whispering-walls"},
+{n:"RISK-CAP-RES",k:"VR serious game",st:"Prototype",a:"It's raining on a mountain town, and you're watching from above like a god. Reach in and help its people before the river rises.",t:"My master's thesis is a <mark>VR game about floods</mark>, made for people with no emergency training, especially secondary school students. I worked on it with Politecnico di Torino and LINKS Foundation, as part of a French-Italian project whose partners include Civil Protection and ARPA Piemonte. <mark>My part is the overworld</mark>, the town you look after from above.",f:["The idea and the <mark>mechanics of the overworld</mark>, and its Unity build", "The interface and the <mark>main menu</mark>", "<mark>Accessibility settings</mark>, with a dyslexia-friendly font, colour blindness filters and high contrast"],d:{"Role": "Design and development of the overworld", "Headset": "Meta Quest 3"},s:["Unity", "C#", "OpenXR", "Meta XR SDK", "GitHub"],
+ v:"risk-cap-res",
+ caso:`<h3>Why a town seen from above</h3>
+<p>RISK-CAP-RES covers three hazards: floods, forest fires and debris flows. There were already VR games that teach you what to do in a flood, and our first-person missions cover much of the same ground. But the partners also insisted on showing what <mark>a reckless choice</mark> can lead to.</p>
+<p>So we thought of letting you watch the flood spread <mark>through a whole town</mark>. We also needed something the three scenarios could share, and you can look down on a fire or a debris flow in the same way.</p>
+<h3>Yellow, orange, red</h3>
+<ol>
+<li><b class="gi">Yellow</b><span>It's raining, but there's still time to prepare. You move cars, clear branches from the river and help people decide where to go.</span></li>
+<li><b class="ho">Orange</b><span>Some roads are flooded and the missions come faster. Most of them are about keeping people away from danger. If you left a car by the river, it's too late to move it.</span></li>
+<li><b class="ro">Red</b><span>There are no more missions. All you can do is watch.</span></li>
+</ol>
+<figure><img src="img/risk-2.webp" width="1408" height="620" loading="lazy" alt="The same mountain town in three stages, with the river wider in each one"><figcaption>The town in yellow, orange and red alert.</figcaption></figure>
+<h3>Why you can't do anything in red</h3>
+<p>At first there were missions in red too, but they sent <mark>completely the wrong message</mark>, because nobody should go out or travel during a red alert. The partners asked us to change that, so we <mark>moved those missions to orange</mark>. Now, in red, you see what your earlier choices led to.</p>
+<figure><img src="img/risk-3.webp" width="1274" height="620" loading="lazy" alt="A red car beside the river, then at the edge of the water, then carried away by it"><figcaption>What happens to a car you don't move in time.</figcaption></figure>
+<h3>Where to put the player</h3>
+<p>This was the hardest thing to get right. Too close to the town, you didn't feel you were outside it. From further away, it was hard to see everything or point at an exact spot.</p>
+<p>I also kept changing my mind about how you pick things up. Leaning in and taking them with your hand has much more impact, but doing it <mark>from a short distance</mark> is easier when there's a lot going on. We went with the distance, because it was much nicer to play.</p>
+<figure><img src="img/risk-4.webp" width="1400" height="848" loading="lazy" alt="A virtual hand picking up a red car from a distance, with a white outline showing where to put it"><figcaption>Moving a car. The white shape shows where it can go.</figcaption></figure>
+<h3>What I changed along the way</h3>
+<p>We tried it informally with colleagues, partners and friends. It went well, except that they didn't like teleporting between three fixed points on the map, so we decided to <mark>take the teleport out</mark>.</p>
+<h3>If I made it again</h3>
+<p>I don't work on it any more, but I'd probably add <mark>more kinds of missions</mark> and more variety in how you move.</p>`},
+{n:"Poisoned Knight",k:"Timed puzzle",st:"Jam game",a:"Your king poisoned you and threw you in his dungeon. You have 20 seconds to find the antidote and escape.",t:"Four of us made this <mark>in two weeks</mark> for the 20 Second Game Jam 2025. When the time runs out you die and start again, and every run <mark>teaches you something new</mark>.",f:["Puzzles that fit into a <mark>20-second run</mark>", "The <mark>layout of the dungeon</mark> and its rooms", "The <mark>short texts</mark>, and changes to keep the puzzles clear when you're in a hurry"],d:{"Role": "Game, level and narrative design"},s:["Godot", "GitHub", "Notion"],u:["Play it in your browser","https://icutter.itch.io/20-second-dungeon"],
+ caso:`<p>This one is full of spoilers. If you'd like to play it first, it won't take you long.</p>
+<h3>Why the knight is poisoned</h3>
+<p>The jam had one rule: the game has to last 20 seconds. We poisoned the knight to have an excuse to kill you when the time runs out. You always wake up in the same room, and the only thing you keep is <mark>what you've learned</mark>.</p>
+<h3>What each room teaches you</h3>
+<ol>
+<li><b class="ho">Start</b><span>There's a lit brazier in the middle of the room. You can push it, but you don't know that yet.</span></li>
+<li><b class="ho">Right</b><span>A dark room full of spikes, where a turning lamp lights one part at a time. It's there to teach you how light works. At the end there's a torch, and it's easy to think you have to fetch it on every run, but you don't.</span></li>
+<li><b class="ho">Ahead</b><span>You can't see a thing in here until you realise you can push the brazier in from the first room.</span></li>
+<li><b class="ho">Further on</b><span>The compass on the floor has four symbols around it. You'll find the same ones in the last room, and the compass tells you which way to go after each of them.</span></li>
+<li><b class="ho">Left</b><span>The last room is a maze with hidden spikes. If you remember the compass, you can come straight here, cross it and take the antidote.</span></li>
+</ol>
+<figure><img src="img/pk-1.webp" width="900" height="560" loading="lazy" alt="A dark dungeon room where a lamp lights up a few spikes, with the knight standing in the shadow"><figcaption>The room on the right. The lamp keeps turning.</figcaption></figure>
+<figure><img src="img/pk-4.webp" width="900" height="560" loading="lazy" alt="A bright room full of holes in the floor, with four fires and the knight on the floor under a sign that says space to restart"><figcaption>The last room, after a wrong step.</figcaption></figure>
+<p>You could also go left on your very first run and try to guess your way through the maze. You'd waste a lot of time, though, and you wouldn't know that the antidote is in there.</p>
+<h3>The room with the empty braziers</h3>
+<p>I co-designed the whole game, and this is the room I did <mark>entirely on my own</mark>. It starts out pitch black, with spikes everywhere except on one small square. You'll never land on it without light, so you always die.</p>
+<p>With the fire in the room, the spikes are easy to avoid. The hard part becomes the empty braziers, because you have to <mark>push them out of the way</mark> quickly to clear the next door.</p>
+<figure><img src="img/pk-2.webp" width="900" height="560" loading="lazy" alt="The knight among empty braziers in a dark room, with a lit brazier surrounded by spikes near the entrance"><figcaption>The same room with the fire in it.</figcaption></figure>
+<h3>What I changed along the way</h3>
+<p>At first we had far too many rooms, and a run never fitted into 20 seconds, so we <mark>cut some of them</mark>. The antidote was in one place and the exit in another, and there was no way to reach both in time. We put them <mark>in the same room</mark>.</p>
+<p>In an isometric room it isn't obvious where the knight should go when you press W, so we also <mark>adjusted the controls</mark> to suit the view.</p>
+<h3>If I made it again</h3>
+<p>I'd <mark>redraw the symbols</mark> around the compass. The bone and the skull with a bone are the same pale colour, and with the clock running they're hard to tell apart.</p>
+<figure><img src="img/pk-3.webp" width="1124" height="682" loading="lazy" alt="The compass room: a compass rose on the floor under an empty brazier, with four small symbols around it"><figcaption>The compass room. The bone is top left, the skull and bone are bottom right.</figcaption></figure>`,
+ v:"poisoned-knight"},
+{n:"Pluma",k:"Flying action game",e:"soon",st:"Early development",a:"You're the last bird of Paradise, and God needs you to deliver a letter to the Devil.",t:"Think Skate Story, but with a bird, flying from Heaven all the way down to Hell. I'm making it with <mark>three friends</mark>, as the only designer, and we'll <mark>release it on Steam</mark>. It's still early, and we're working out how the whole game should play.",f:["<mark>Boss fights</mark>, like the one in the video", "Levels where you have to <mark>fly precisely</mark>", "Levels where you have to be <mark>really fast</mark>"],d:{"Role": "Game, level and narrative design (solo)"},s:["Unity", "GitHub", "Miro"],u:["Follow us on Instagram","https://www.instagram.com/fatslicestudio/"],
+ v:"pluma"}],
+web:[
+{n:"This website",k:"Portfolio",st:"Always changing",t:"The one you're on. I wanted it to feel a bit like meeting me, so there's a <mark>painting of me</mark> that looks back at you and holds a laptop you can scroll into.",f:["A <mark>portrait in layers</mark>, so the eyes, head, tie and earrings each move on their own", "Three words in the intro, each opening its section with a <mark>brush stroke</mark>", "A few things that <mark>react if you play</mark> with them"],d:{"Role": "Concept and art direction"},s:["HTML", "CSS", "JavaScript"],
+ v:"site",c:"sito"}],
+mobile:[
+{n:"Barattalo",k:"University project",a:"Help someone with their phone, and you've paid for a guitar lesson.",t:"A <mark>time bank app</mark>, where you pay with your time instead of money. You <mark>earn points</mark> by helping people near you, and you spend them when you're the one who needs help.",f:["Post <mark>what you're good at</mark>, when you're free and how many points you'd like for it", "Pick <mark>a day and a time</mark> to ask for help, and sort out the rest in the chat", "Join <mark>events nearby</mark>, such as film nights and book readings"],d:{"Role": "UX design, visual design and frontend development"},s:["React Native", "Expo"],
+ caso:`<h3>Who it's for</h3>
+<p>We made it for a User Experience Design course, thinking of <mark>people who are on their own</mark>. The classic example is the older man who's fine with WhatsApp but gets stuck on SPID, the digital ID you need for public services in Italy.</p>
+<p>The person using the app in the video is Elio, a retired teacher. He gives Italian lessons and spends his points on learning Spanish.</p>
+<h3>A jar full of points</h3>
+<p>The name puts together two Italian words, <em>baratto</em> (barter) and <em>barattolo</em> (jar). That's why your points are <mark>coins in a jar</mark> on the home screen. They leave the jar when you ask for help, and if you cancel they go back in.</p>
+<h3>What I did</h3>
+<p>I worked on the UX, did the frontend development and <mark>decided how the app looks</mark>, from the palette to the overall style. Each category has its own background colour, so you can tell a gardening job from a Spanish lesson before you read the title.</p>
+<figure><img src="img/bara-1.webp" width="1470" height="978" loading="lazy" alt="Three screens of the app: the home with a jar of coins, a list of illustrated listings, and the form to offer your help"><figcaption>The home, the listings and the page where you offer your help.</figcaption></figure>
+<h3>If I made it again</h3>
+<p>It's a few years old, so I'd start by giving it a <mark>more modern look</mark>.</p>
+<p>We designed it for people who already know the basics of a smartphone. I'd like to open it up to those who are less confident, by letting <mark>a relative or a neighbour</mark> ask for help on their behalf. I'd also make the <mark>smaller text bigger</mark>, so it's more comfortable to read.</p>
+<p>I'd <mark>work on trust</mark> too. You might be letting a stranger into your home, and all you have to go on is a photo and a few reviews.</p>`,
+ v:"barattalo",c:"app"}]};
+/* strumenti che so usare, sempre visibili sopra la lista; quelli scritti nella riga s del progetto aperto si evidenziano */
+const STRUMENTI={game:["Unity", "Godot", "C#", "OpenXR", "Meta XR SDK", "Blender", "GitHub", "Notion", "Jira", "Miro"],
+web:["HTML", "CSS", "JavaScript", "TypeScript", "React", "Node.js", "Tailwind CSS", "Figma", "Photoshop", "Illustrator"],
+mobile:["React Native", "Expo", "Kotlin", "Jetpack Compose"]};
+/* ---- fine progetti ---- */
+const N=['Home','About','Work','Contact'];
+let mode='game',sel=0,W,H,L,tops=[0],cur=-1,S0,X0,Y0,lit=-1,busy=0;
+
+/* lavori */
+const quadro=p=>p.v?`<div class="cor ${p.c||''}">${p.c==='sito'?'<i></i>':''}<div class="vid"><video src="video/${p.v}.mp4" poster="video/${p.v}.jpg" preload="none" muted loop playsinline aria-label="Preview of ${p.n}, no sound"></video><button class="pausa" aria-label="Play the preview"></button></div></div>`:p.i?`<div class="cor"><img class="foto" src="img/${p.i[0]}" alt="${p.i[1]}"></div>`:p.c==='app'?`<div class="cor app"><div class="vid carta"><em>${p.n}</em></div></div>`:`<div class="cor carta"><em>${p.n}</em></div>`;
+$('quadro').addEventListener('click',e=>{const d=e.target.closest('.vid');if(!d)return;const v=d.firstChild;if(v.play){v.fermo=!v.paused;v.paused?v.play():v.pause()}});
+/* i video si scaricano e girano solo quando sono sullo schermo */
+const occhio=new IntersectionObserver(l=>l.forEach(e=>{const v=e.target;v.vista=e.isIntersecting;if(!v.vista)v.pause();else if(!calm&&!v.fermo)v.play().catch(()=>{})}),{threshold:.2});
+for(const n of['play','pause'])$('quadro').addEventListener(n,e=>{const b=e.target.nextElementSibling;b?.classList.toggle('ferma',n==='pause');b?.setAttribute('aria-label',(n==='pause'?'Play':'Pause')+' the preview')},true);
+const pick=i=>{sel=i;const p=P[mode][i];all('#lista button').forEach((b,n)=>b.setAttribute('aria-pressed',n===i));
+ all('#strumenti li').forEach(l=>{const u=(p.s||[]).includes(l.textContent);l.classList.toggle('usa',u);u?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current')});
+ $('quadro').innerHTML=`${quadro(p)}${p.a?`<p class="apre">${p.a}</p>`:''}<div class="info"><div><p class="t">${p.t}</p>${p.u?`<a class="go" href="${p.u[1]}" target="_blank" rel="noopener">${p.u[0]}</a>`:''}</div>${p.f.length?`<ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}<dl>${Object.entries({[mode==='game'?'Genre':'Type']:p.k,Status:p.st,...p.d}).filter(x=>x[1]).map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></div>${p.caso?`<details class="caso"><summary><span class="qua"><img src="img/quaderno-1.webp" width="240" height="173" alt=""><img src="img/quaderno-2.webp" width="240" height="173" alt=""></span>How I designed it</summary><div>${p.caso}</div></details>`:''}`;{const v=$('quadro').querySelector('video');occhio.disconnect();if(v)occhio.observe(v)}$('quadro').querySelector('.caso')?.addEventListener('toggle',measure);measure()};
+const bollo=p=>p.e?`<img class="soon" src="img/soon.webp" width="280" height="157" alt="Coming soon">`:'';
+const setMode=m=>{mode=m;$('lavori').className=m;$('strumenti').innerHTML=STRUMENTI[m].map(x=>`<li>${x}</li>`).join('');all('#modi button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
+ $('lista').innerHTML=P[m].map((p,i)=>`<button data-i="${i}">${p.n}${bollo(p)}</button>`).join('');pick(0)};
+$('lista').onclick=e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)};
+/* quattro pennellate coprono lo schermo, sotto cambia la sezione, poi scorrono via */
+let velo=false;
+const apri=async(m,b)=>{if(velo)return;if(calm){setMode(m);go(2);return}
+ velo=true;b?.classList.add('va');const v=$('velo'),st=[...v.children],O=['game','web','mobile'],d=m==='game'||(cur===2&&O.indexOf(m)<O.indexOf(mode))?1:-1;
+ st.forEach(e=>e.src=`img/tratto-${{game:'nero',web:'ottanio',mobile:'bordeaux'}[m]}.webp`);await Promise.all(st.map(e=>e.decode().catch(()=>{})));v.style.visibility='visible';
+ const run=(a,z,ms,easing)=>Promise.all(st.map((e,i)=>e.animate([a,z].map(x=>({transform:`translateX(${x*d}%) scale(${d},${i%2?-1:1})`})),{duration:ms,delay:i*65,easing,fill:'both'}).finished));
+ try{await run(-88,0,480,'cubic-bezier(.35,0,.15,1)');setMode(m);scrollTo(0,tops[2]);await new Promise(f=>requestAnimationFrame(()=>requestAnimationFrame(f)));await run(0,88,520,'cubic-bezier(.6,0,.75,.35)')}
+ finally{v.style.visibility='hidden';st.forEach(e=>e.getAnimations().forEach(a=>a.cancel()));b?.classList.remove('va');velo=false;location.hash=m==='game'?'games':m}};
+$('modi').onclick=e=>{const b=e.target.closest('button');if(b&&b.dataset.m!==mode)apri(b.dataset.m)};
+$('scelta').onclick=e=>{const b=e.target.closest('button');if(b)apri(b.dataset.m,b)};
+/* i link che finiscono con #games, #web o #mobile aprono subito quella parte */
+const daLink=()=>{const m={'#games':'game','#web':'web','#mobile':'mobile'}[location.hash];if(m&&!velo&&(m!==mode||cur!==2)){setMode(m);scrollTo(0,tops[2])}};addEventListener('hashchange',daLink);
+
+/* navigazione */
+$('track').insertAdjacentHTML('beforeend',N.map(n=>`<button>${n}</button>`).join(''));
+const tabs=all('#track button');
+const go=i=>{i=clamp(i,0,3);scrollTo({top:tops[i],behavior:calm?'auto':'smooth'})};
+addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();go(cur+d)}});
+let x0=null,drag=false;
+$('track').onpointerdown=e=>{x0=e.clientX;drag=false};
+$('track').onpointermove=e=>{if(x0===null)return;if(!drag&&Math.abs(e.clientX-x0)>6){drag=true;$('track').setPointerCapture(e.pointerId)}
+ if(drag){const r=$('track').getBoundingClientRect(),p=clamp((e.clientX-r.left)/r.width*4-.5,0,3),i=Math.min(2,p|0);scrollTo(0,tops[i]+(tops[i+1]-tops[i])*(p-i))}};
+addEventListener('pointerup',()=>{if(drag)go(cur);x0=null});addEventListener('pointercancel',()=>{x0=null;drag=false});
+$('track').onclick=e=>{const i=tabs.indexOf(e.target);if(!drag&&i>=0)go(i)};
+
+/* misure: si leggono solo quando cambia la finestra, mai durante lo scorrimento */
+const pin=$('pin'),io=$('io'),chi=$('chi'),lines=all('#chi .f'),intro=$('intro'),G=[.29107,.62143,.70893,.82857];
+function measure(){
+ W=pin.clientWidth;H=pin.clientHeight;pin.classList.toggle('port',W/H<1);
+ L=$('home').offsetHeight-H;const end=document.documentElement.scrollHeight-H;
+ tops=[0,L*.96,$('lavori').offsetTop,Math.min($('ciao').offsetTop,end)];
+ const w=io.offsetWidth,h=io.offsetHeight,[a,b,c,d]=G;
+ S0={x:io.offsetLeft+w*a,y:io.offsetTop+h*b,w:w*(c-a),h:h*(d-b),l:io.offsetLeft,t:io.offsetTop};S0.s=Math.min(Math.max(S0.w/W,S0.h/H),S0.h/($('scelta').offsetHeight*1.12));S0.c=$('scelta').offsetTop+$('scelta').offsetHeight/2-H/2;
+ figs.forEach(o=>o.u=o.f.offsetWidth/1120);
+ lit=-1;draw()}
+/* scorrendo, la scena e la presentazione crescono insieme: sembra di entrare nel portatile */
+function draw(){busy=0;figs.forEach(o=>o.r=0);const y=scrollY,t=clamp(y/(L*.55)),e=calm?(t>.4?1:0):t*t*(3-2*t);
+ if(y<=L+H){const s=S0.s**(1-e),p=(s-S0.s)/(1-S0.s),k=s/S0.s,x0=S0.x+S0.w/2,y0=S0.y+S0.h/2,cx=x0+(W/2-x0)*p,cy=y0+(H/2-y0)*p,u=1-p**3,off=S0.c*s*u,ix=Math.max(0,(W-S0.w/S0.s)/2)*u,iy=Math.max(0,(H-S0.h/S0.s)/2)*u,sh=S0.c*u;
+  chi.style.transform=`translate3d(${cx-W/2*s}px,${cy-H/2*s-off}px,0) scale(${s})`;chi.style.clipPath=e<1?`inset(${Math.max(0,iy+sh)}px ${ix}px ${Math.max(0,iy-sh)}px ${ix}px round ${14*(1-p)}px)`:'none';
+  io.style.transform=`translate3d(${cx-S0.l-(x0-S0.l)*k}px,${cy-S0.t-(y0-S0.t)*k}px,0) scale(${k})`;io.style.visibility=e<1?'':'hidden';intro.style.opacity=clamp(1-e*3);
+  const n=calm?9:Math.round(clamp((y/L-.5)/.36)*3)+(e<.02?9:0);if(n!==lit){lit=n;lines.forEach((l,i)=>l.classList.toggle('on',i<n))}
+  const a=e<.95,c=e>.5;if(chi.inert!==a)chi.inert=a;if(intro.inert!==c)intro.inert=c}
+ let i=0;while(i<2&&y>=tops[i+1])i++;const p=clamp(i+(y-tops[i])/Math.max(1,tops[i+1]-tops[i]),0,3);
+ $('pill').style.transform=`translateX(${p*100}%)`;const c=Math.round(p);if(c!==cur){cur=c;tabs.forEach((b,n)=>n===c?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'))}}
+const ask=()=>{if(!busy)busy=requestAnimationFrame(draw)};
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',measure);
+
+/* sguardo: gli occhi partono subito, la testa li segue con calma. I livelli dipinti si spostano di quantita' diverse e danno profondita'. A movimento finito il ciclo si ferma. */
+const figs=all('.fig').map(f=>({f,bk:f.querySelector('.bk'),head:f.querySelector('.head'),ft:f.querySelector('.ft'),fr:f.querySelector('.fr'),pu:[...f.querySelectorAll('.pu')],or:[...f.querySelectorAll('.or')],p:[.3,-.1,0,0],a:0,v:0,e:[0,0],w:[0,0],z:{n:0,t:0,u:0,i:0},u:1}));let mx=null,my=0,look=0;
+const posto=o=>o.r||(o.r=o.f.getBoundingClientRect());
+const put=o=>{const [ex,ey,hx,hy]=o.p,u=o.u,T=(x,y,g)=>`translate3d(${x*u}px,${y*u}px,0)${g?` rotate(${g}deg)`:''}`;
+ o.pu.forEach(e=>e.style.transform=T(ex*31,ey*(ey<0?15:17)));o.head.style.transform=T(hx*9,hy*7,hx*2.8);o.ft.style.transform=T(hx*12,hy*9);o.fr.style.transform=T(hx*5,hy*3);o.bk.style.transform=T(hx*1,hy*2,hx*1.8);o.or.forEach((e,i)=>e.style.transform=`rotate(${o.a+o.e[i]}deg)`)};
+const see=()=>{let on=false;for(const o of figs){const h0=o.p[2];if(o.f.parentNode===io&&!chi.inert)continue;const b=posto(o);if(b.bottom<0||b.top>H)continue;
+  const dx=mx-b.left-b.width*.5,dy=my-b.top-b.height*.21,d=Math.hypot(dx,dy)||1,k=Math.min(1,d/(b.width*.35)),go=[dx/d*k,dy/d*k,calm?0:clamp(dx/(W*.42),-1,1),calm?0:clamp(dy/(H*.5),-1,1)];
+  if(o.z.fe)go.fill(0);            /* arruffata: testa dritta, occhi al centro */
+  go.forEach((v,i)=>{const g=v-o.p[i];if(Math.abs(g)>.002){o.p[i]+=g*(i<2?.3:.09);on=true}else o.p[i]=v});
+  /* gli orecchini pendono dritti e dondolano in ritardo sulla testa */
+  if(!calm){const meta=-o.p[2]*2.8+(o.p[2]-h0)*150;o.v=(o.v+(meta-o.a)*.05)*.93;o.a+=o.v;if(Math.abs(o.v)>.02||Math.abs(meta-o.a)>.06)on=true}
+  /* piu' la spinta del cursore, separata per ogni orecchino */
+  o.e.forEach((a,i)=>{if(!a&&!o.w[i])return;let v=(o.w[i]-a*.035)*.955;a=clamp(a+v,-13,13);if(Math.abs(a)+Math.abs(v)*6<.1)a=v=0;else on=true;o.e[i]=a;o.w[i]=v});
+  put(o)}
+ look=on?requestAnimationFrame(see):0};
+const wake=()=>{if(mx!==null&&!look)look=requestAnimationFrame(see)};
+/* il cursore che sfiora un orecchino lo spinge nella sua direzione */
+const sfiora=x=>{if(calm||mx===null)return;const dx=clamp((x.clientX-mx)*.09,-1.3,1.3),R=x.pointerType==='touch'?16:8;if(!dx)return;
+ const x0=Math.min(mx,x.clientX)-R,x1=Math.max(mx,x.clientX)+R;
+ for(const o of figs){if(o.f.parentNode===io&&!chi.inert)continue;const q=posto(o),h=(x.clientY-q.top)/q.height;if(h<.15||h>.45||q.top>H)continue;o.or.forEach((e,i)=>{const b=e.getBoundingClientRect();if(x1>b.left&&x0<b.right&&x.clientY>b.top-R&&x.clientY<b.bottom+R)o.w[i]=clamp(o.w[i]-dx,-1.9,1.9)})}};
+/* zona sensibile: ovale con viso e chioma della testa, senza le lunghezze. Servono 10 passate ampie di fila; dopo 1s senza passate, o fuori dalla zona, si riparte da zero */
+const testa=(x,y)=>((x-.5)/.272)**2+((y-.232)/.219)**2<1;
+const stupisci=o=>{const z=o.z;if(z.si)return;z.si=1;z.n=0;Promise.all([...o.f.querySelectorAll('.s')].map(i=>i.decode?.().catch(()=>{}))).then(()=>{
+ z.fe=1;o.p.fill(0);put(o);o.f.classList.add('arr');if(!calm){o.w[0]=1.7;o.w[1]=-1.7;wake()}
+ setTimeout(()=>{z.fe=0;wake();o.f.classList.remove('arr');o.f.classList.add('dopo');setTimeout(()=>{o.f.classList.remove('dopo');z.si=0;z.n=0;z.a=null},500)},2000)})};
+const strofina=e=>{const t=performance.now();for(const o of figs){const z=o.z;if(z.si||(o.f.parentNode===io&&!chi.inert))continue;
+ const b=posto(o);if(b.bottom<0||b.top>H)continue;const x=(e.clientX-b.left)/b.width,y=(e.clientY-b.top)/b.width;if(testa(x,y)){if(t-z.i>1000)z.n=0;z.i=t}if(!z.a||t-z.u>500){z.a=z.f=z.p=[x,y];z.h=0;z.ok=0}z.u=t;
+ const d=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]),q=[x,y],l=d(z.p,q),k=Math.ceil(l/.015);for(let i=1;i<=k;i++)if(testa(z.p[0]+(x-z.p[0])*i/k,z.p[1]+(y-z.p[1])*i/k))z.h+=l/k;z.p=q;
+ if(d(z.a,q)>d(z.a,z.f))z.f=q;const v=d(z.a,z.f);
+ if(v>.08&&((z.f[0]-z.a[0])*(z.f[0]-x)+(z.f[1]-z.a[1])*(z.f[1]-y))/v>.03){z.a=z.f;z.f=q;z.h=testa(x,y)?d(z.a,q):0;z.ok=0}
+ if(!z.ok&&z.h>.13){z.ok=1;z.n=t-z.t>1000?1:z.n+1;z.t=t;if(z.n>9)stupisci(o)}}};
+for(const n of['pointermove','pointerdown'])addEventListener(n,e=>{if(n==='pointermove'){sfiora(e);strofina(e)}mx=e.clientX;my=e.clientY;wake()},{passive:true});
+addEventListener('scroll',()=>{if(scrollY>$('ciao').offsetTop-H)wake()},{passive:true});
+io.onclick=()=>go(1);
+/* cravatta: chi ci passa sopra la spinge, poi oscilla dal nodo e si ferma. La coda segue in ritardo */
+const tie=$('tie'),pala=io.querySelector('.t1'),coda=io.querySelector('.t2');let ta=0,tv=0,ca=0,cv=0,tr=0,px=null;
+const dondola=()=>{tv=(tv-ta*.03)*.965;ta=clamp(ta+tv,-10,10);cv=(cv+(ta*1.15-ca)*.045)*.94;ca=clamp(ca+cv,-12,12);
+ const fermo=Math.abs(ta)+Math.abs(tv)*8+Math.abs(ca)+Math.abs(cv)*8<.12;if(fermo)ta=tv=ca=cv=0;
+ pala.style.transform=`rotate(${ta}deg)`;coda.style.transform=`rotate(${ca}deg)`;tr=fermo?0:requestAnimationFrame(dondola)};
+const spinta=f=>{if(calm)return;tv=clamp(tv-f*.7,-1.15,1.15);if(!tr)tr=requestAnimationFrame(dondola)};
+tie.addEventListener('pointerenter',e=>{px=e.clientX});
+tie.addEventListener('pointermove',e=>{if(px!==null)spinta(clamp((e.clientX-px)*.07,-.8,.8));px=e.clientX});
+tie.addEventListener('pointerleave',()=>px=null);
+tie.addEventListener('click',e=>{e.stopPropagation();const b=tie.getBoundingClientRect();spinta(e.clientX<b.left+b.width/2?1.5:-1.5)});
+figs.forEach(put);setMode('game');(window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>['nero','ottanio','bordeaux'].forEach(c=>{const i=new Image;i.src=`img/tratto-${c}.webp`;i.decode?.().catch(()=>{})}));document.fonts?.ready.then(()=>{measure();daLink()});
+}
+</script></body></html>
